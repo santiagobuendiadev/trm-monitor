@@ -2,7 +2,13 @@ name: Update TRM Data
 
 on:
   schedule:
-    - cron: '0 1 * * *' # Once a day at 8:00 PM COT (01:00 UTC)
+    # GitHub runs scheduled workflows on a best-effort basis: runs start
+    # hours late and some are dropped, especially at the top of the hour
+    # (no run happened for 2026-12-01). Use off-peak minutes and two
+    # backup times; a run with nothing new just refreshes updated_at.
+    - cron: '17 1 * * *'  # 8:17 PM COT
+    - cron: '47 11 * * *' # 6:47 AM COT (backup)
+    - cron: '23 17 * * *' # 12:23 PM COT (backup)
   workflow_dispatch: # Allow manual trigger
   push:
     branches:
@@ -12,6 +18,11 @@ on:
       - 'rates.json'
       - 'rates/**'
       - 'README.md'
+
+# Never run two updates at the same time (they would race on git push).
+concurrency:
+  group: update-trm
+  cancel-in-progress: false
 
 jobs:
   update-trm:
