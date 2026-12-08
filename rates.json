@@ -1,6 +1,6 @@
 {
   "base": "COP",
-  "updated_at": "2026-12-08T06:53:28-05:00",
+  "updated_at": "2026-12-08T17:39:23-05:00",
   "trm": {
     "value": 3490.52,
     "valid_from": "2026-12-08T00:00:00-05:00",
@@ -15,24 +15,24 @@
       "type": "oficial"
     },
     "EUR": {
-      "value": 3792.45,
-      "per_usd": 0.920387,
+      "value": 3785.82,
+      "per_usd": 0.921999,
       "source": "BCE (Banco Central Europeo)",
-      "source_date": "2026-12-07",
+      "source_date": "2026-12-08",
       "type": "referencia"
     },
     "MXN": {
-      "value": 176.25,
-      "per_usd": 19.804326,
+      "value": 175.44,
+      "per_usd": 19.895906,
       "source": "BCE (Banco Central Europeo)",
-      "source_date": "2026-12-07",
+      "source_date": "2026-12-08",
       "type": "referencia"
     },
     "BRL": {
-      "value": 613.68,
-      "per_usd": 5.687805,
+      "value": 605.6,
+      "per_usd": 5.763692,
       "source": "BCE (Banco Central Europeo)",
-      "source_date": "2026-12-07",
+      "source_date": "2026-12-08",
       "type": "referencia"
     },
     "PEN": {
