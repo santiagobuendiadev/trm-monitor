@@ -1,14 +1,14 @@
 {
-  "value": 177.9,
+  "value": 176.25,
   "unit": "COP",
   "currency": "MXN",
-  "valid_from": "2026-12-05T00:00:00-05:00",
-  "valid_until": "2026-12-07T00:00:00-05:00",
+  "valid_from": "2026-12-08T00:00:00-05:00",
+  "valid_until": "2026-12-09T00:00:00-05:00",
   "success": true,
   "id": null,
-  "per_usd": 19.803907,
+  "per_usd": 19.804326,
   "source": "BCE (Banco Central Europeo)",
-  "source_date": "2026-12-04",
+  "source_date": "2026-12-07",
   "type": "referencia",
-  "updated_at": "2026-12-07T04:53:09-05:00"
+  "updated_at": "2026-12-07T19:48:27-05:00"
 }
