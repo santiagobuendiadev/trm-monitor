@@ -1,14 +1,14 @@
 {
-  "value": 605.6,
+  "value": 612.86,
   "unit": "COP",
   "currency": "BRL",
-  "valid_from": "2026-12-08T00:00:00-05:00",
-  "valid_until": "2026-12-09T00:00:00-05:00",
+  "valid_from": "2026-12-10T00:00:00-05:00",
+  "valid_until": "2026-12-10T00:00:00-05:00",
   "success": true,
   "id": null,
-  "per_usd": 5.763692,
+  "per_usd": 5.688695,
   "source": "BCE (Banco Central Europeo)",
-  "source_date": "2026-12-08",
+  "source_date": "2026-12-09",
   "type": "referencia",
-  "updated_at": "2026-12-09T07:51:50-05:00"
+  "updated_at": "2026-12-09T20:46:18-05:00"
 }
