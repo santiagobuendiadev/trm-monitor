@@ -1,14 +1,14 @@
 {
-  "value": 3751.94,
+  "value": 3720.83,
   "unit": "COP",
   "currency": "EUR",
-  "valid_from": "2026-12-16T00:00:00-05:00",
-  "valid_until": "2026-12-16T00:00:00-05:00",
+  "valid_from": "2026-12-17T00:00:00-05:00",
+  "valid_until": "2026-12-17T00:00:00-05:00",
   "success": true,
   "id": null,
   "per_usd": 0.93423,
   "source": "BCE (Banco Central Europeo)",
   "source_date": "2026-12-16",
   "type": "referencia",
-  "updated_at": "2026-12-16T18:27:23-05:00"
+  "updated_at": "2026-12-17T02:21:11-05:00"
 }
