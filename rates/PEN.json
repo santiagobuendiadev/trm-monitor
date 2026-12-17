@@ -1,14 +1,14 @@
 {
-  "value": 999.74,
+  "value": 999.95,
   "unit": "COP",
   "currency": "PEN",
   "valid_from": "2026-12-17T00:00:00-05:00",
   "valid_until": "2026-12-17T00:00:00-05:00",
   "success": true,
   "id": null,
-  "per_usd": 3.477,
+  "per_usd": 3.476286,
   "source": "BCRP (Banco Central de Reserva del Peru)",
-  "source_date": "2026-12-15",
+  "source_date": "2026-12-16",
   "type": "referencia",
-  "updated_at": "2026-12-17T12:20:55-05:00"
+  "updated_at": "2026-12-17T16:17:49-05:00"
 }
