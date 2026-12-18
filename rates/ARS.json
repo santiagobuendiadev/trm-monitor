@@ -1,14 +1,14 @@
 {
-  "value": 2.14,
+  "value": 2.13,
   "unit": "COP",
   "currency": "ARS",
   "valid_from": "2026-12-18T00:00:00-05:00",
   "valid_until": "2026-12-18T00:00:00-05:00",
   "success": true,
   "id": null,
-  "per_usd": 1619.0,
+  "per_usd": 1624.0,
   "source": "BCRA (Banco Central de la Republica Argentina)",
-  "source_date": "2026-12-17",
+  "source_date": "2026-12-18",
   "type": "referencia",
-  "updated_at": "2026-12-18T11:56:30-05:00"
+  "updated_at": "2026-12-18T16:12:41-05:00"
 }
