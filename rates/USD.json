@@ -1,14 +1,14 @@
 {
-  "value": 3459.43,
+  "value": 3445.69,
   "unit": "COP",
   "currency": "USD",
-  "valid_from": "2026-12-18T00:00:00-05:00",
-  "valid_until": "2026-12-18T00:00:00-05:00",
+  "valid_from": "2026-12-19T00:00:00-05:00",
+  "valid_until": "2026-12-21T00:00:00-05:00",
   "success": true,
-  "id": "2034801",
+  "id": "2035801",
   "per_usd": 1.0,
   "source": "Superfinanciera (TRM oficial)",
-  "source_date": "2026-12-18",
+  "source_date": "2026-12-19",
   "type": "oficial",
-  "updated_at": "2026-12-18T16:12:41-05:00"
+  "updated_at": "2026-12-19T01:18:45-05:00"
 }
