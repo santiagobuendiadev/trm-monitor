@@ -1,49 +1,49 @@
 {
   "base": "COP",
-  "updated_at": "2026-12-23T16:58:11-05:00",
+  "updated_at": "2026-12-24T02:28:30-05:00",
   "trm": {
-    "value": 3472.7,
-    "valid_from": "2026-12-23T00:00:00-05:00",
-    "valid_until": "2026-12-23T00:00:00-05:00"
+    "value": 3450.9,
+    "valid_from": "2026-12-24T00:00:00-05:00",
+    "valid_until": "2026-12-24T00:00:00-05:00"
   },
   "rates": {
     "USD": {
-      "value": 3472.7,
+      "value": 3450.9,
       "per_usd": 1.0,
       "source": "Superfinanciera (TRM oficial)",
-      "source_date": "2026-12-23",
+      "source_date": "2026-12-24",
       "type": "oficial"
     },
     "EUR": {
-      "value": 3708.15,
+      "value": 3684.87,
       "per_usd": 0.936505,
       "source": "BCE (Banco Central Europeo)",
       "source_date": "2026-12-23",
       "type": "referencia"
     },
     "MXN": {
-      "value": 173.24,
+      "value": 172.15,
       "per_usd": 20.045327,
       "source": "BCE (Banco Central Europeo)",
       "source_date": "2026-12-23",
       "type": "referencia"
     },
     "BRL": {
-      "value": 614.42,
+      "value": 610.56,
       "per_usd": 5.651995,
       "source": "BCE (Banco Central Europeo)",
       "source_date": "2026-12-23",
       "type": "referencia"
     },
     "PEN": {
-      "value": 995.0,
+      "value": 988.76,
       "per_usd": 3.490143,
       "source": "BCRP (Banco Central de Reserva del Peru)",
       "source_date": "2026-12-22",
       "type": "referencia"
     },
     "ARS": {
-      "value": 2.13,
+      "value": 2.12,
       "per_usd": 1629.0,
       "source": "BCRA (Banco Central de la Republica Argentina)",
       "source_date": "2026-12-23",
