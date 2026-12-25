@@ -1,6 +1,6 @@
 {
   "base": "COP",
-  "updated_at": "2026-12-25T02:42:25-05:00",
+  "updated_at": "2026-12-25T12:56:58-05:00",
   "trm": {
     "value": 3386.6,
     "valid_from": "2026-12-25T00:00:00-05:00",
@@ -36,12 +36,11 @@
       "type": "referencia"
     },
     "PEN": {
-      "value": 987.22,
+      "value": 968.83,
       "per_usd": 3.495571,
       "source": "BCRP (Banco Central de Reserva del Peru)",
       "source_date": "2026-12-23",
-      "type": "referencia",
-      "stale": true
+      "type": "referencia"
     },
     "ARS": {
       "value": 2.08,
@@ -51,7 +50,5 @@
       "type": "referencia"
     }
   },
-  "errors": {
-    "PEN": "BCRP (Banco Central de Reserva del Peru): Expecting value: line 1 column 1 (char 0)"
-  }
+  "errors": {}
 }
