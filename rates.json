@@ -1,6 +1,6 @@
 {
   "base": "COP",
-  "updated_at": "2026-12-30T13:44:01-05:00",
+  "updated_at": "2026-12-30T17:48:05-05:00",
   "trm": {
     "value": 3419.64,
     "valid_from": "2026-12-30T00:00:00-05:00",
@@ -36,17 +36,17 @@
       "type": "referencia"
     },
     "PEN": {
-      "value": 977.44,
-      "per_usd": 3.498571,
+      "value": 975.61,
+      "per_usd": 3.505143,
       "source": "BCRP (Banco Central de Reserva del Peru)",
-      "source_date": "2026-12-28",
+      "source_date": "2026-12-29",
       "type": "referencia"
     },
     "ARS": {
       "value": 2.1,
-      "per_usd": 1629.0,
+      "per_usd": 1630.0,
       "source": "BCRA (Banco Central de la Republica Argentina)",
-      "source_date": "2026-12-29",
+      "source_date": "2026-12-30",
       "type": "referencia"
     }
   },
